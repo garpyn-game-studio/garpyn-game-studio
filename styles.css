@@ -15,3 +15,13 @@
 /* Kazakh locale: use typefaces with complete Kazakh Cyrillic glyph coverage. */
 html[lang="kk"]{--sans:"Noto Sans",Arial,sans-serif;--serif:"Noto Serif Display",Georgia,serif;}
 html[lang="kk"] .eyebrow,html[lang="kk"] .section-kicker,html[lang="kk"] .project-status,html[lang="kk"] .card-index,html[lang="kk"] .art-label,html[lang="kk"] .coordinate,html[lang="kk"] .hero-foot,html[lang="kk"] .hero-side,html[lang="kk"] .project-visual-caption,html[lang="kk"] .stats-row small,html[lang="kk"] .roles small,html[lang="kk"] .footer-right{font-family:"Noto Sans",Arial,sans-serif;letter-spacing:.08em;}
+
+/* Join page: transparent early-stage collaboration terms and contact details */
+.join-terms{margin-top:58px;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:780px}
+.join-terms h3{font-size:clamp(30px,5vw,58px);line-height:.98;letter-spacing:-.055em;margin:26px 0 20px}
+.join-terms h3 em{font-family:var(--serif);font-weight:500;color:var(--accent)}
+.join-terms>p{max-width:700px;color:var(--muted);font-size:13px;line-height:1.9}
+.join-terms .join-disclaimer{font-size:11px;opacity:.8}
+.join-email,.contact-email{margin-top:20px;color:var(--muted);font-size:12px}
+.join-email a,.contact-email a{color:var(--accent);text-decoration:none}
+.join-email a:hover,.contact-email a:hover{text-decoration:underline}
