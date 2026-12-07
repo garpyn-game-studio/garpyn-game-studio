@@ -22,7 +22,6 @@
       projectText:"We are currently shaping our first development initiatives and testing ideas that could become something bigger. There is more to come — and we want the right people to build it with us.",
       projectButton:"Follow our development",
       projectLogKicker:"DEVELOPMENT LOG", projectLogTitle:"MORE TO<br><em>COME.</em>", projectLogText:"We will publish project details, screenshots, prototypes and development updates here as they become ready to share.", projectVisualCaption:"PROTOTYPE SPACE<br>NO LIMITS, JUST ITERATION",
-      tickerText:"BUILD <b>✳</b> EXPERIMENT <b>✳</b> PLAY <b>✳</b> REPEAT <b>✳</b> BUILD <b>✳</b> EXPERIMENT <b>✳</b> PLAY <b>✳</b> REPEAT <b>✳</b>",
       homeCardAbout:"Discover our story, vision, and the principles behind the studio.", homeCardFocus:"Explore our creative and technical development directions.", homeCardProjects:"Follow prototypes, experiments, and future releases.", homeCardJoin:"Meet the roles we are looking to bring into the team.",
       aboutBandTitle:"BUILT ON<br><em>CURIOSITY.</em>", aboutBandLink:"Meet the team",
       focusIndexOne:"01 / DESIGN", focusIndexTwo:"02 / CODE", focusIndexThree:"03 / WORLDS", focusIndexFour:"04 / PEOPLE",
@@ -31,6 +30,7 @@
       joinKicker:"OPEN CALL", joinTitle:"GOOD GAMES<br>NEED <em>GOOD PEOPLE.</em>", joinIntro:"We are building our crew. If you love making games, there may be a place for you here.",
       roleOne:"Programmers", roleTwo:"Game designers", roleThree:"3D & 2D artists", roleFour:"Level designers", roleFive:"Sound designers", roleSix:"Creative minds",
       joinNote:"Experience helps. Curiosity matters more. Beginners with commitment are welcome.", joinButton:"Tell us about yourself",
+      established:"EST. 2026", heroArtTop:"FIG. 001 <span>—</span> THE UNKNOWN", heroArtBottom:"CREATION IN PROGRESS", heroSide:"GARPYN / INDEPENDENT BY DESIGN", homeExplore:"EXPLORE GARPYN", homeIndexOne:"01 / STUDIO", homeIndexTwo:"02 / CRAFT", homeIndexThree:"03 / WORK", homeIndexFour:"04 / PEOPLE", aboutBandKicker:"GARPYN GAME STUDIO", projectStamp:"G / 001", languageLabel:"Language", menuOpen:"Open menu", menuClose:"Close menu",
       contactKicker:"HAVE AN IDEA?", contactTitle:"LET'S MAKE<br><em>IT REAL.</em>"
     },
     ru: {
@@ -52,7 +52,6 @@
       projectText:"Сейчас мы формируем первые направления разработки и проверяем идеи, которые могут вырасти во что-то большее. Впереди ещё много интересного — и мы хотим создавать это вместе с подходящими людьми.",
       projectButton:"Следить за разработкой",
       projectLogKicker:"ДНЕВНИК РАЗРАБОТКИ", projectLogTitle:"ЭТО ТОЛЬКО<br><em>НАЧАЛО.</em>", projectLogText:"Здесь будут появляться подробности проектов, скриншоты, прототипы и новости разработки по мере готовности.", projectVisualCaption:"ПРОСТРАНСТВО ПРОТОТИПОВ<br>БЕЗ ГРАНИЦ. ТОЛЬКО ЭКСПЕРИМЕНТЫ",
-      tickerText:"СОЗДАВАТЬ <b>✳</b> ИССЛЕДОВАТЬ <b>✳</b> ИГРАТЬ <b>✳</b> ПОВТОРЯТЬ <b>✳</b> СОЗДАВАТЬ <b>✳</b> ИССЛЕДОВАТЬ <b>✳</b> ИГРАТЬ <b>✳</b> ПОВТОРЯТЬ <b>✳</b>",
       homeCardAbout:"Узнайте нашу историю, цели и принципы работы студии.", homeCardFocus:"Познакомьтесь с нашими творческими и техническими направлениями.", homeCardProjects:"Следите за прототипами, экспериментами и будущими релизами.", homeCardJoin:"Познакомьтесь с направлениями, в которых мы ищем участников команды.",
       aboutBandTitle:"В ОСНОВЕ —<br><em>ЛЮБОЗНАТЕЛЬНОСТЬ.</em>", aboutBandLink:"Познакомиться с командой",
       focusIndexOne:"01 / ДИЗАЙН", focusIndexTwo:"02 / КОД", focusIndexThree:"03 / МИРЫ", focusIndexFour:"04 / ЛЮДИ",
@@ -61,6 +60,7 @@
       joinKicker:"МЫ ИЩЕМ ЛЮДЕЙ", joinTitle:"ХОРОШИМ ИГРАМ<br>НУЖНЫ <em>ХОРОШИЕ ЛЮДИ.</em>", joinIntro:"Мы собираем команду. Если вы любите создавать игры, возможно, здесь найдётся место и для вас.",
       roleOne:"Программисты", roleTwo:"Геймдизайнеры", roleThree:"2D- и 3D-художники", roleFour:"Дизайнеры уровней", roleFive:"Звукорежиссёры", roleSix:"Креативные специалисты",
       joinNote:"Опыт будет плюсом. Любознательность важнее. Начинающие с серьёзным настроем тоже приветствуются.", joinButton:"Расскажите о себе",
+      established:"ОСНОВАНА В 2026", heroArtTop:"РИС. 001 <span>—</span> НЕИЗВЕДАННОЕ", heroArtBottom:"СОЗДАНИЕ В ПРОЦЕССЕ", heroSide:"GARPYN / НЕЗАВИСИМОСТЬ В ДЕТАЛЯХ", homeExplore:"ЗНАКОМЬТЕСЬ С GARPYN", homeIndexOne:"01 / СТУДИЯ", homeIndexTwo:"02 / НАПРАВЛЕНИЯ", homeIndexThree:"03 / ПРОЕКТЫ", homeIndexFour:"04 / КОМАНДА", aboutBandKicker:"GARPYN GAME STUDIO", projectStamp:"G / 001", languageLabel:"Язык", menuOpen:"Открыть меню", menuClose:"Закрыть меню",
       contactKicker:"ЕСТЬ ИДЕЯ?", contactTitle:"ДАВАЙТЕ<br><em>ВОПЛОТИМ ЕЁ.</em>"
     },
     kk: {
@@ -82,7 +82,6 @@
       projectText:"Қазір біз алғашқы әзірлеу бағыттарын қалыптастырып, үлкен жобаға айналуы мүмкін идеяларды сынап жатырмыз. Алда әлі көп жаңалық бар — оны бірге жасайтын адамдарды іздейміз.",
       projectButton:"Әзірлеу барысын бақылау",
       projectLogKicker:"ӘЗІРЛЕУ КҮНДЕЛІГІ", projectLogTitle:"ӘЛІ ДЕ КӨП<br><em>ЖАҢАЛЫҚ БАР.</em>", projectLogText:"Жоба туралы мәліметтер, скриншоттар, прототиптер мен әзірлеу жаңалықтары дайын болған сайын осында жарияланады.", projectVisualCaption:"ПРОТОТИПТЕР КЕҢІСТІГІ<br>ШЕКТЕУ ЖОҚ. ТЕК ІЗДЕНІС",
-      tickerText:"ЖАСАУ <b>✳</b> ЗЕРТТЕУ <b>✳</b> ОЙНАУ <b>✳</b> ҚАЙТАЛАУ <b>✳</b> ЖАСАУ <b>✳</b> ЗЕРТТЕУ <b>✳</b> ОЙНАУ <b>✳</b> ҚАЙТАЛАУ <b>✳</b>",
       homeCardAbout:"Біздің тарихымызбен, мақсатымызбен және студия қағидаларымен танысыңыз.", homeCardFocus:"Шығармашылық және техникалық бағыттарымызды зерттеңіз.", homeCardProjects:"Прототиптер, тәжірибелер және алдағы шығарылымдар туралы біліңіз.", homeCardJoin:"Командаға шақырылатын мамандықтармен танысыңыз.",
       aboutBandTitle:"НЕГІЗІМІЗ —<br><em>ІЗДЕНІС ПЕН ҚЫЗЫҒУШЫЛЫҚ.</em>", aboutBandLink:"Командамен танысу",
       focusIndexOne:"01 / ДИЗАЙН", focusIndexTwo:"02 / КОД", focusIndexThree:"03 / ӘЛЕМДЕР", focusIndexFour:"04 / АДАМДАР",
@@ -91,6 +90,7 @@
       joinKicker:"КОМАНДАҒА ШАҚЫРУ", joinTitle:"ЖАҚСЫ ОЙЫНҒА<br><em>ЖАҚСЫ АДАМДАР КЕРЕК.</em>", joinIntro:"Біз командамызды қалыптастырып жатырмыз. Ойын жасауды ұнатсаңыз, сізге де орын табылуы мүмкін.",
       roleOne:"Бағдарламашылар", roleTwo:"Ойын дизайнерлері", roleThree:"2D және 3D суретшілер", roleFour:"Деңгей дизайнерлері", roleFive:"Дыбыс дизайнерлері", roleSix:"Шығармашыл мамандар",
       joinNote:"Тәжірибе артықшылық береді. Бірақ ізденімпаздық маңыздырақ. Ынталы жаңадан бастаушылар да қош келдіңіздер.", joinButton:"Өзіңіз туралы айтыңыз",
+      established:"ҚҰРЫЛҒАН ЖЫЛЫ — 2026", heroArtTop:"СУРЕТ 001 <span>—</span> БЕЛГІСІЗ ӘЛЕМ", heroArtBottom:"ЖАСАЛУ ҮСТІНДЕ", heroSide:"GARPYN / ТӘУЕЛСІЗ ШЫҒАРМАШЫЛЫҚ", homeExplore:"GARPYN СТУДИЯСЫМЕН ТАНЫСУ", homeIndexOne:"01 / СТУДИЯ", homeIndexTwo:"02 / БАҒЫТТАР", homeIndexThree:"03 / ЖОБАЛАР", homeIndexFour:"04 / КОМАНДА", aboutBandKicker:"GARPYN GAME STUDIO", projectStamp:"G / 001", languageLabel:"Тіл", menuOpen:"Мәзірді ашу", menuClose:"Мәзірді жабу",
       contactKicker:"ИДЕЯҢЫЗ БАР МА?", contactTitle:"ОНЫ БІРГЕ<br><em>ЖҮЗЕГЕ АСЫРАЙЫҚ.</em>"
     }
   };
@@ -105,6 +105,10 @@
       const key = element.dataset.i18n;
       const value = translations[lang][key];
       if (typeof value === "string") element.innerHTML = value;
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach(element => {
+      const key = element.dataset.i18nAria;
+      if (translations[lang][key]) element.setAttribute("aria-label", translations[lang][key]);
     });
     buttons.forEach(button => {
       const active = button.dataset.lang === lang;
@@ -128,12 +132,12 @@
     menuToggle.addEventListener("click", () => {
       const opened = nav.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", String(opened));
-      menuToggle.setAttribute("aria-label", opened ? "Close menu" : "Open menu");
+      menuToggle.setAttribute("aria-label", translations[document.documentElement.lang].menuClose);
     });
     nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
       nav.classList.remove("open");
       menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open menu");
+      menuToggle.setAttribute("aria-label", translations[document.documentElement.lang].menuOpen);
     }));
   }
 
