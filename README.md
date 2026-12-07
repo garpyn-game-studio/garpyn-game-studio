@@ -6,7 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/">Visit our website ↗</a>
+  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/">Visit our website ↗</a><br>
+  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/about.html">About</a> ·
+  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/focus.html">What we do</a> ·
+  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/projects.html">Projects</a> ·
+  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/join.html">Join the team</a> ·
+  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/contact.html">Contact</a>
   &nbsp;·&nbsp;
   <a href="#english">English</a> ·
   <a href="#русский">Русский</a> ·
