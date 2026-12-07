@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://garpyn-game-studio.github.io/garpyn-game-studio/">Visit our website ↗</a>
+  &nbsp;·&nbsp;
   <a href="#english">English</a> ·
   <a href="#русский">Русский</a> ·
   <a href="#қазақша">Қазақша</a>
