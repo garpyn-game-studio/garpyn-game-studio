@@ -132,7 +132,7 @@
     menuToggle.addEventListener("click", () => {
       const opened = nav.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", String(opened));
-      menuToggle.setAttribute("aria-label", translations[document.documentElement.lang].menuClose);
+      menuToggle.setAttribute("aria-label", translations[document.documentElement.lang][opened ? "menuClose" : "menuOpen"]);
     });
     nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
       nav.classList.remove("open");
