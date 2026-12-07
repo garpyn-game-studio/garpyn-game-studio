@@ -25,3 +25,32 @@ html[lang="kk"] .eyebrow,html[lang="kk"] .section-kicker,html[lang="kk"] .projec
 .join-email,.contact-email{margin-top:20px;color:var(--muted);font-size:12px}
 .join-email a,.contact-email a{color:var(--accent);text-decoration:none}
 .join-email a:hover,.contact-email a:hover{text-decoration:underline}
+
+
+/* Readability pass: make primary text and controls comfortably readable. */
+body{font-size:16px}
+.nav a,.top-cta{font-size:13px}
+.lang-button{font-size:12px}
+.hero-lead{font-size:17px}
+.text-link,.underlined-link{font-size:14px}
+.button{font-size:14px}
+.large-copy{font-size:20px}
+.about-text>p:not(.large-copy){font-size:16px}
+.section-heading p,.join-heading p{font-size:16px}
+.focus-card h3{font-size:18px}
+.focus-card p{font-size:15px;line-height:1.8}
+.project-copy>p{font-size:16px}
+.roles b{font-size:18px}
+.join-bottom p{font-size:15px}
+.join-terms>p{font-size:16px;line-height:1.85}
+.join-terms .join-disclaimer{font-size:14px}
+.join-email,.contact-email{font-size:15px}
+.contact-link{font-size:14px}
+.footer>p{font-size:13px}
+@media(max-width:700px){
+  .hero-lead{font-size:16px}
+  .focus-card h3{font-size:16px}
+  .focus-card p{font-size:14px}
+  .roles b{font-size:16px}
+  .join-terms>p{font-size:15px}
+}
